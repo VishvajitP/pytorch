@@ -204,5 +204,6 @@ caffe2.egg-info
 # Below files are not deleted by "setup.py clean".
 
 # Visual Studio Code files
-.vscode
 .vs
+config.bat
+node_modules
